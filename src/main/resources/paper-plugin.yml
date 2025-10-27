@@ -1,0 +1,20 @@
+name: sxarfutils
+version: '1.0'
+main: me.sxarf.sxarfswords.Sxarfswords
+api-version: '1.21'
+authors:
+  - sxarf
+description: >
+  The most simple open source plugin with custom swords.
+  Please contact s0ulant on Discord to get the plugin.
+
+commands:
+  sxarfutils:
+    description: Get special custom swords with unique abilities
+    usage: /sxarfswords get <sword_name>
+    permission: sxarfswords.get
+
+permissions:
+  sxarfutils.get:
+    description: Allows players to get special swords
+    default: op

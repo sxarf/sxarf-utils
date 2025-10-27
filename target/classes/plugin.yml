@@ -1,0 +1,9 @@
+﻿name: sxarfutils
+version: '1.0'
+main: me.sxarf.sxarfswords.Sxarfswords
+api-version: '1.21'
+
+commands:
+  sxarfutils:
+    description: Get special custom swords with unique abilities
+    usage: /sxarfutils <util> <arg-1>
